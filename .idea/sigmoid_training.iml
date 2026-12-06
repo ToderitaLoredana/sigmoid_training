@@ -5,7 +5,7 @@
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/StatisticalAnalysis/.venv" />
     </content>
-    <orderEntry type="jdk" jdkName="~/Documents/Sigmoid_GeneralFolder/sigmoid_training/.venv" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="~/Documents/Sigmoid_mentoring/sigmoid_training/.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
   <component name="PackageRequirementsSettings" />
