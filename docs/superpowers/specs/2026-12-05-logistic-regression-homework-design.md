@@ -9,7 +9,7 @@ Create the requested chapter-five homework in `5.logistic_regression` by reusing
 - Derive a balanced binary class from continuous `MEDV`: `1` when `MEDV` is at least the dataset median and `0` otherwise.
 - Exclude `MEDV` from predictors to prevent target leakage.
 - Study predictor correlations with the class and explain the strongest relationships from a housing-market perspective.
-- Compare scikit-learn `LogisticRegression` with a from-scratch binary logistic-regression implementation.
+- Compare scikit-learn `LogisticRegression` with the `LogisticRegression` implementation supplied in the SMLH book.
 - Train and evaluate both implementations on all predictors and on predictors whose absolute class correlation is between 0.5 and 0.8.
 - Use `train_test_split` and report `accuracy_score` on held-out test data.
 

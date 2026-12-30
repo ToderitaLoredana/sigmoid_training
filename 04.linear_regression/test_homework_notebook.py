@@ -41,6 +41,24 @@ class HomeworkNotebookTest(unittest.TestCase):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, self.markdown)
 
+    def test_uses_the_books_gradient_descent_implementation(self):
+        required_code = (
+            "def gradientDescent",
+            "np.random.random",
+            "np.random.shuffle",
+            "math.ceil",
+            "batch_size",
+            "np.matmul",
+        )
+        for item in required_code:
+            with self.subTest(item=item):
+                self.assertIn(item, self.code)
+        self.assertNotIn("np.linalg.pinv", self.code)
+        self.assertIn(
+            "self.gradientDescent(X, y, learning_rate=0.0000001)",
+            self.code,
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -4,7 +4,7 @@
 
 **Goal:** Build and verify a complete logistic-regression homework notebook using the previous task's Boston Housing data.
 
-**Architecture:** The notebook loads the unchanged CSV from `4.linear_regression`, derives a median-based binary target, and uses leakage-safe train-only preprocessing. A shared evaluation function trains scikit-learn and from-scratch models on identical full and correlation-selected feature sets and returns a comparison table.
+**Architecture:** The notebook loads the unchanged CSV from `4.linear_regression`, derives a median-based binary target, and uses leakage-safe train-only preprocessing. A shared evaluation function trains scikit-learn and the SMLH book model on identical full and correlation-selected feature sets and returns a comparison table.
 
 **Tech Stack:** Python, Jupyter, pandas, NumPy, matplotlib, seaborn, scikit-learn, unittest
 
@@ -47,9 +47,9 @@
 - Test: `5.logistic_regression/test_logistic_regression_notebook.py`
 
 **Interfaces:**
-- Produces: `LogisticRegressionFromScratch.fit`, `.predict_proba`, `.predict`, and `evaluate_feature_set`; notebook globals `ALL_FEATURES`, `SELECTED_FEATURES`, and `results`
+- Produces: the SMLH book class `LogisticRegression` with `.fit`, `.predict_proba`, `.predict`, and `evaluate_feature_set`; notebook globals `ALL_FEATURES`, `SELECTED_FEATURES`, and `results`
 
-- [ ] Implement the minimal complete notebook: data load, class mapping, correlations, interpretation, custom model, shared preprocessing/evaluation, results, and interpretation.
+- [ ] Implement the minimal complete notebook: data load, class mapping, correlations, interpretation, SMLH book model, shared preprocessing/evaluation, results, and interpretation.
 - [ ] Run the notebook integration test; expect all assertions to pass.
 - [ ] Execute the notebook through its code cells and save the resulting outputs into the notebook.
 - [ ] Re-run the integration test and the repository's full unittest discovery; expect zero failures.
